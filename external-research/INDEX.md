@@ -2,7 +2,7 @@
 
 **Last `/gr` pass: 2026-12-12 — CHECK-IN.** Watch row re-checked: Braxus's FarCry2VR went from v1.0.4 to v1.2.1 (fifteen releases 2026-11-30 to 12-12: wrist HUD, left-handed play, menu pointer, magnified scopes, per-gun alignment); pointer in engine-research/inbox/.
 
-_Previous: **Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: Braxus's FarCry2VR: no new release (still v1; pointer in engine-research/inbox/._
+_Previous: **Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: Braxus's FarCry2VR: no new release (still v1.0.4), a co-developer named; pointer in engine-research/inbox/._
 
 _Previous: **Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty; watch check: Braxus's FarCry2VR is still at v1.0.4 (2026-11-08), unchanged. Nothing new._
 
