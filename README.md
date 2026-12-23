@@ -1,5 +1,11 @@
 # far-cry-2-vr
 
+> ### ⏸️ Paused (2026-09-23)
+>
+> **There is already a VR mod for Far Cry 2: [FarCry2VR](https://github.com/Braxusx/FarCry2VR)** by Braxus. Use that one.
+>
+> Work on this project is paused. Everything here stays as it was for anyone who wants to read it.
+
 **Far Cry 2** — a flat-to-VR modding project.
 
 Consolidated on 2026-08-30: each folder below used to be one of this project's
