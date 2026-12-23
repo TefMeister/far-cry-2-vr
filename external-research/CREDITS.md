@@ -111,3 +111,7 @@ just grateful to have learned from it.
 ## Sources (2026-11-07)
 
 - **Braxus**, Far Cry 2 VR (FarCry2VR) — https://github.com/Braxusx/FarCry2VR
+
+## Sources (2026-12-23)
+
+- **Braxus**, FarCry2VR release notes v1.2.2 to v1.2.5 (link in the 2026-11-07 topic)
