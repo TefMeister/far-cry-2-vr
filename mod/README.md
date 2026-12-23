@@ -1,5 +1,11 @@
 # Far Cry 2 VR
 
+> ### ⏸️ Paused (2026-09-23)
+>
+> **There is already a VR mod for Far Cry 2: [FarCry2VR](https://github.com/Braxusx/FarCry2VR)** by Braxus. Use that one.
+>
+> Work on this project is paused. Everything here stays as it was for anyone who wants to read it.
+
 A work-in-progress **VR support mod for Far Cry 2** (2008, Ubisoft Montreal —
 **Dunia Engine**), aiming at full stereo rendering with head tracking in a PC VR
 headset via SteamVR.
